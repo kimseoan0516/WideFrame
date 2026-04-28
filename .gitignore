@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Root-level generated outputs (results/ folder is tracked)
+/result.jpg
+/panorama.jpg
+/viewer.html
+*.avi
+
+# OS
+.DS_Store
+Thumbs.db
