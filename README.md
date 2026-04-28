@@ -26,9 +26,7 @@
 
 **데모 영상:**
 
-https://github.com/kimseoan0516/WideFrame/assets/results/ptz_demo.mp4
-
-<video src="results/ptz_demo.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/0c9a5209-6a16-4743-8455-e120faa440db
 
 ---
 
